@@ -55,6 +55,7 @@
     "docs/adrs/adr-template.md",
     "docs/adrs/index.md",
     "docs/adrs/schema-template-automatic-releases.md",
+    "docs/design/tokenless-release-guards.md",
     "legal/CLA.md",
     "legal/CORPORATE_CLA.md",
     "legal/INDIVIDUAL_CLA.md",

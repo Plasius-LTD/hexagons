@@ -8,6 +8,10 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+- Patch only the compatible development process-launcher lock entries and retain installed argument-parser/child-process regressions (#40).
+
+
+- Align the tokenless publication client, final main check and isolated npm configuration with the Schema release contract (#40).
 ## [1.0.23] - 2026-11-22
 
 - Refresh supported npm dependencies and transitive security fixes across published tooling and runtime dependency locks.
