@@ -85,3 +85,10 @@ inventory deliberately when public package files change. Add real notes under
 `npm run build` copies the required game CSS module into both ESM and CommonJS
 outputs using Node. A missing source or failed copy stops the build, and
 `npm run pack:check` requires both built copies in the package inventory.
+
+## Tokenless release guards
+
+Publication uses the owning repository main `cd.yml` and protected production
+environment with GitHub OIDC. The pinned client, final main check and isolated npm
+configuration are covered by executable release-boundary tests. See
+[the release design](docs/design/tokenless-release-guards.md) (Task #40).
