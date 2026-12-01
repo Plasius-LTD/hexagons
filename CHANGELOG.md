@@ -8,10 +8,13 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+## [1.0.24] - 2026-12-01
+
 - Patch only the compatible development process-launcher lock entries and retain installed argument-parser/child-process regressions (#40).
 
 
 - Align the tokenless publication client, final main check and isolated npm configuration with the Schema release contract (#40).
+
 ## [1.0.23] - 2026-11-22
 
 - Refresh supported npm dependencies and transitive security fixes across published tooling and runtime dependency locks.
@@ -195,7 +198,7 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ---
 
-[Unreleased]: https://github.com/Plasius-LTD/hexagons/compare/v1.0.23...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/hexagons/compare/v1.0.24...HEAD
 
 ## [1.0.0] - 2026-02-11
 
@@ -223,3 +226,4 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 [1.0.21]: https://github.com/Plasius-LTD/hexagons/releases/tag/v1.0.21
 [1.0.22]: https://github.com/Plasius-LTD/hexagons/releases/tag/v1.0.22
 [1.0.23]: https://github.com/Plasius-LTD/hexagons/releases/tag/v1.0.23
+[1.0.24]: https://github.com/Plasius-LTD/hexagons/releases/tag/v1.0.24
