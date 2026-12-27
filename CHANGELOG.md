@@ -8,6 +8,8 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+## [1.0.25] - 2026-12-27
+
 ### Fixed
 
 - Corrected the README example to mount the exported `Game` component and documented the CSS Modules requirement for browser builds.
@@ -202,7 +204,7 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ---
 
-[Unreleased]: https://github.com/Plasius-LTD/hexagons/compare/v1.0.24...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/hexagons/compare/v1.0.25...HEAD
 
 ## [1.0.0] - 2026-02-11
 
@@ -231,3 +233,4 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 [1.0.22]: https://github.com/Plasius-LTD/hexagons/releases/tag/v1.0.22
 [1.0.23]: https://github.com/Plasius-LTD/hexagons/releases/tag/v1.0.23
 [1.0.24]: https://github.com/Plasius-LTD/hexagons/releases/tag/v1.0.24
+[1.0.25]: https://github.com/Plasius-LTD/hexagons/releases/tag/v1.0.25
