@@ -22,13 +22,23 @@ npm install @plasius/hexagons
 ## Module formats
 
 This package publishes dual ESM and CJS artifacts.
-When CJS output is emitted under `dist-cjs/*.js` with `type: module`, `dist-cjs/package.json` is generated with `{ "type": "commonjs" }` to ensure Node `require(...)` compatibility.
-
+The CommonJS build includes a `dist-cjs/package.json` that marks its files as
+CommonJS. Both entry points load CSS Modules, so use a browser bundler that
+handles `.module.css` files. Plain Node.js cannot load the styles directly.
 
 ## Usage
 
-```ts
-import { worldMap } from "@plasius/hexagons";
+In a React 19 browser app with a matching version of `react-dom`, add
+`<div id="root"></div>` to the page and mount the public `Game` component
+from your TSX entry point. Make sure the app and package resolve to one
+React instance, especially when linking packages locally.
+
+```tsx
+import { createRoot } from "react-dom/client";
+import { Game } from "@plasius/hexagons";
+
+const root = document.getElementById("root");
+if (root) createRoot(root).render(<Game />);
 ```
 
 The supported public API is the root module export from `src/index.ts`. Internal

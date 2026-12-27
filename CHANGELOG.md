@@ -8,6 +8,10 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+### Fixed
+
+- Corrected the README example to mount the exported `Game` component and documented the CSS Modules requirement for browser builds.
+
 ## [1.0.24] - 2026-12-01
 
 - Patch only the compatible development process-launcher lock entries and retain installed argument-parser/child-process regressions (#40).
